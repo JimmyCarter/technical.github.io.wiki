@@ -14,7 +14,7 @@ yes_sssss
 + red
 + blue
 + glow
-### -pink-
+### _pink_
 ### **yellow**
 ### ~~funny~~
 ***
