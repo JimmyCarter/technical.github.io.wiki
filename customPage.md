@@ -9,12 +9,12 @@ yes_sssss
 >>> 这是一个引用
 >>>> 这是一个引用
 - 1.0
-‘’‘ 
+'''
 protected void onCreate(Bundle savedInstanceState) {
     super.onCreate(savedInstanceState);
     setContentView(R.layout.activity_main);
 }
-’‘’
+'''
 - 3.0
 + red
 + blue
